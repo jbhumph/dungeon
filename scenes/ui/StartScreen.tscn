@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://c76lung0xptts"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 640.0
+color = Color(0.672044, 0.599203, 0.843592, 1)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 364.0
+offset_top = 65.0
+offset_right = 810.0
+offset_bottom = 158.0
+text = "Title"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StartButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 467.0
+offset_top = 383.0
+offset_right = 692.0
+offset_bottom = 429.0
+text = "Start Game
+"

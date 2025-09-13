@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot-specific
+.import/
+.export/
+*.translation
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Editor settings
+*.tmp
